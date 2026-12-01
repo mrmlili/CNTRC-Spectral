@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the published journal article when using this software or the archived computational results."
+title: "An Independent Reduced-Order Chebyshev–Ritz Analysis of Nonlinear Vibration in Functionally Graded CNT-Reinforced Composite Beams"
+type: article
+authors:
+  - family-names: Jalili
+    given-names: Maryam
+  - family-names: Noeiaghdam
+    given-names: Samad
+journal: "Journal of Applied Mathematics & Data Analytics"
+volume: "2"
+issue: "4"
+start: "58"
+end: "72"
+year: 2026
+url: "https://jamda.abru.ac.ir/article_746846.html"
+repository-code: "https://github.com/mrmlili/CNTRC-Spectral"

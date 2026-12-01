@@ -1,0 +1,8 @@
+Reference execution environment for v0.6
+Python: 3.13.5
+Platform: Linux-6.18.57-x86_64-with-glibc2.41
+Architecture: x86_64
+NumPy: 2.3.5
+SciPy: 1.17.0
+Test suite: 30/30 PASS (see results/test_suite_v0.6.log)
+Primary-branch runner: completed successfully in reference environment; see v0.6 CSV outputs and CHECKPOINT_FA_v0.6.md.
